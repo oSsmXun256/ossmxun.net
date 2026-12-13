@@ -1,13 +1,19 @@
-# oSsmXun / ossmxun.net
+# [お刺身くんのホームページ](https://ossmxun.net/)
 
-お刺身くんのホームページです。MinaUI v0.2.0のカードとレイアウトだけで、Accounts、Projects、Contactをシンプルに構成しています。
+アカウント、制作物、連絡先を紹介する静的サイトです。ページは [index.html](index.html) と [contact.html](contact.html) にあります。
 
-## Local preview
+## ローカルプレビュー
 
-静的サイトのため、任意のHTTPサーバーから配信してください。例:
+リポジトリのルートで HTTP サーバーを起動し、[localhost:8000](http://localhost:8000/) を開きます。Python を使う場合は次のコマンドで起動できます。
 
-```text
+```sh
 python -m http.server 8000
 ```
 
-`minaui.css` / `minaui.js` はMinaUI v0.2.0の配布ファイル、`mina-site.css` / `mina-error.css` はこのサイト固有のレイアウトです。`minaui.glass.js` と `minaui-aqua-compat.css` は必要なページだけで使えるオプションです。
+## スタイルとスクリプト
+
+| 用途 | ファイル |
+| --- | --- |
+| 通常ページとエラーページのレイアウト | [mina-site.css](mina-site.css)、[mina-error.css](mina-error.css) |
+| MinaUI v0.2.0 のカードとレイアウト | [minaui.css](minaui.css)、[minaui.js](minaui.js) |
+| ページごとに追加するオプション | [minaui.glass.js](minaui.glass.js)、[minaui-aqua-compat.css](minaui-aqua-compat.css) |
